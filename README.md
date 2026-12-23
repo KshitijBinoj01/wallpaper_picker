@@ -1,2 +1,2 @@
 # wallpaper_picker
-A wallpaper picking app for KDE Plasma.
+A wallpaper picking script for KDE Plasma.
