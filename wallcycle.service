@@ -1,0 +1,12 @@
+[Unit]
+Description=KDE Wallpaper + Pywal Rotator
+After=plasma-plasmashell.service graphical-session.target
+
+[Service]
+ExecStartPre=/bin/sleep 7
+ExecStart=%h/.local/bin/wallcycle
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
